@@ -6,3 +6,5 @@ so far, here's the list of projects:
 * GeoPiezīmes
 * GyroTelpa/GyroPiezīmes/GyroGalds/GyroTāfele
 * SānRullis
+
+[[back|drunken_octo_ninja wiki]]
