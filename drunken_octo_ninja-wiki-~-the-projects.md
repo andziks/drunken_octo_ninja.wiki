@@ -4,4 +4,4 @@ so far, here's the list of projects:
 * SitComOrg
 * GeoŽogs
 * GeoPiezīmes
-* GyroTelpa
+* GyroTelpa/GyroPiezīmes/GyroGalds/GyroTāfele
