@@ -1,5 +1,5 @@
 #drunken_octo_ninja wiki
 
-*the idea
-*projects
-*updates
+* the idea
+* projects
+* updates
