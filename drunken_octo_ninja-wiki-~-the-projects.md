@@ -5,3 +5,4 @@ so far, here's the list of projects:
 * GeoŽogs
 * GeoPiezīmes
 * GyroTelpa/GyroPiezīmes/GyroGalds/GyroTāfele
+* SānRullis
