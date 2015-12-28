@@ -1,1 +1,5 @@
-Welcome to the drunken_octo_ninja wiki!
+#drunken_octo_ninja wiki
+
+* the idea
+* the projects
+* update notes
