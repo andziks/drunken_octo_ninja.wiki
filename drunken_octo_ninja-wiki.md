@@ -2,4 +2,4 @@
 
 * the idea
 * the projects
-* the updates
+* update notes
