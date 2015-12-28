@@ -1,4 +1,4 @@
-                                                                                                                 ##<[[back|drunken_octo_ninja wiki]]>
+                                                                                  ## [[back|drunken_octo_ninja wiki]]
 so the idea of this all is to develop and pull to play store several android apps.
 i have a bunch of ideas and there are some new coming in from time to time. all of them should be documented somewhere, some of them should be here, having separate project folder with a structure.
 
