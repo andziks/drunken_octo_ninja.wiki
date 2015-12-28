@@ -16,4 +16,20 @@ overall minimum structure for each project should be as follows:
         - {res}
         - {build}
 
+besides projects' folders there's *sandbox* for any kind of poetry. there's also *resource repository* with such a structure:
+* pics
+    + png
+    + jpg
+    + gif
+    + other
+* sounds
+    + mp3
+    + aac
+    + other
+* videos
+    + mp4
+    + avi
+    + other
+* other
+
 [[back|drunken_octo_ninja wiki]]
