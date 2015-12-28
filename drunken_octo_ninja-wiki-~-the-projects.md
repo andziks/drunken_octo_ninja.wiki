@@ -1,7 +1,7 @@
 so far, here's the list of projects:
-* CuteNotes
-* CuteSpeed
+* CutePiezīmes
+* CuteĀtrums
 * SitComOrg
-* GeoFence
-* GeoNotes
-* GyroSpace
+* GeoŽogs
+* GeoPiezīmes
+* GyroTelpa
